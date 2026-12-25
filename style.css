@@ -1,0 +1,12 @@
+body { margin: 0; background: #10161e; color: #f8f4ec; font: 17px/1.6 Avenir, "Avenir Next", system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 22px 80px; }
+header { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 22px; }
+header img { width: 42px; height: 42px; }
+header a { color: inherit; text-decoration: none; }
+h1 { font-size: 32px; line-height: 1.2; margin: 40px 0 6px; }
+h2 { font-size: 20px; margin: 34px 0 6px; }
+p, ul { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+a { color: #ffb13d; }
+.quiet, footer { color: #a9b1bb; font-size: 15px; }
+footer { margin-top: 56px; }
